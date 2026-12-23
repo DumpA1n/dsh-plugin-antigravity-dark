@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Antigravity-style dark",
+    "description": "Applies Antigravity's actual Legacy Dark runtime palette to DSH's dark theme: charcoal surfaces, gray text, #007ACC primary accents, warm gold inline code, and the Default Dark syntax colors. Light mode stays unchanged; disable this plugin to restore the stock dark palette."
+  }
+}

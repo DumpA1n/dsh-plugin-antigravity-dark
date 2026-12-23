@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Antigravity 风格暗色",
+    "description": "把 Antigravity 当前 Legacy Dark 主题的实际运行时色值映射到 DSH 暗色模式：炭黑表面、灰白文字、#007ACC 主强调色、暖金行内代码和 Default Dark 语法配色。亮色模式保持不变；在插件中禁用即可恢复原生暗色主题。"
+  }
+}
